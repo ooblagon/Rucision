@@ -1,0 +1,12 @@
+[package]
+name = "vision"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+nokhwa = {version = "0.10.4", features = ["input-native", "output-threaded"]}
+soren = {path = "../soren"}
+winit = "0.30.13"
+objc = "0.2.7"
