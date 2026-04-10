@@ -46,7 +46,6 @@ struct App {
 }
 impl ApplicationHandler for App {
     fn resumed(&mut self, event_loop: &ActiveEventLoop) {
-        println!("resumed");
 
         let attributes = WindowAttributes::default();
         let window = event_loop.create_window(WindowAttributes::default().with_inner_size(
